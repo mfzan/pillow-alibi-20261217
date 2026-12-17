@@ -2,7 +2,7 @@
 
 import os
 
-ENTRY = 'In my defense, you said five more minutes, so I kept you comfortable.'
+ENTRY = "In my defense, you said 'five more minutes' and I took it as a legally binding cuddle contract with no expiry date."
 
 
 def main(output_path="/output/entry.txt"):
